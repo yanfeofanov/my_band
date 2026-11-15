@@ -1,0 +1,11 @@
+{
+  "unityVersion": "",
+  "android": {
+    "compileSdk": "",
+    "ndkVersion": ""
+  },
+  "ios": {
+    "frameworkPath": "ios/UnityExport/UnityFramework.framework",
+    "dataPath": "ios/UnityExport/Data"
+  }
+}
