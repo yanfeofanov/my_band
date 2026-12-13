@@ -6,6 +6,48 @@
     content="width=device-width, initial-scale=1">
     <title>Портфолио</title>
     <style>
+* {margin: 0; padding: 0; box-sizing: border-box;}
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background: #fafafa;
+            color: #111;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: -20%;
+            z-index: -2;
+            background: 
+            radial-gradient(circle at 20% 30%, rgba(0,0,0,.18), transparent 40%),
+            radial-gradient(circle at 80% 70%, rgba(0,0,0,.12), transparent 40%);
+            animation: smoke 16s ease-in-out infinite;
+        }
+        @keyframes smoke {
+            50% {transform: scale(1.2) rotate(6deg);}
+        }
+        body::after {
+            content: '';
+            position: fixed;
+            inset: -50%;
+            z-index: -1;
+            background: 
+            repeating-linear-gradient(-15deg, transparent 0 90px, rgba(0,0,0,.05) 90px 91px);
+        }
+
+        nav {
+            position: fixed;
+            top: 0; left: 0; width: 100%;
+            padding:  16px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(250, 250, 250, .85);
+            backdrop-filter: blur(10px);
+            
+        }
 
     </style>
 </head>
