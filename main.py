@@ -46,9 +46,39 @@
             align-items: center;
             background: rgba(250, 250, 250, .85);
             backdrop-filter: blur(10px);
-            
+            border-bottom: 1px solid #ddd;
+            z-index: 10;
         }
-
+        .logo {font-weight: 800; font-size: 1.3rem;}
+            nav ul {display: flex; gap: 24px; list-style: none;}
+            nav a {color: #555; text-decoration: none; font-size: .9rem;}
+            nav a:hover {color: #000;}
+        .skew {
+            background: #fff;
+            border: 1px solid #e5e5e5;
+            border-radius: 6px;
+            transform: skewY(-2deg);
+            padding: 50px 40px;
+            margin: 40px 0;
+            box-shadow: 0 10px 30px
+            rgba(0,0,0,.05);
+        }
+        .skew > * {transform: skewY(2deg);}
+        .hero {
+            max-width: 1100px;
+            margin:  0 auto;
+            padding: 120px 6% 40px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        .hero div {flex: 1;}
+        h1 {
+            font-size: clamp(2em, 5vw, 3rem);
+            line-height:  1.15;
+            margin-bottom:  18px;
+            letter-spacing: -1px;
+        }
     </style>
 </head>
 <body>
