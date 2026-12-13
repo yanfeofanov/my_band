@@ -51,7 +51,43 @@
                 <h3>Дизайн<h3>
                     <p>Figma, UI/UX</p>
             </div>
-            
+        <div class="card">
+            <h3>Frontend</h3>
+            <p>React, TypeScript</p>
+        </div>
+        </div>
+     </section>
+     <!--Проекты-->
+     <section id="works">
+        <div class="label">Портфолио</div>
+        <h2>Мои проекты</h2>
+        <div class="grid">
+            <div class="project">
+                <img src="assets/project1.jpg" alt="Проект 1">
+                <div class="info">
+                    <h3>E-commerce</h3>
+                    <p>Маркетплейс с корзиной</p>
+                </div>
+            </div>
+        </div>
+     </section>
+     <!--Контакты-->
+     <section id="contact">
+        <div class="label">Контакты</div>
+        <h2>Давайте работать</h2>
+        <div class="contact-grid">
+            <div>
+                <a href="mailto:hello@example.com">hello@example.com</a>
+                <a href="https://github.com/username">🦑 github.com/username</a>
+            </div>
+            <form onsubmit="event.preventDefault(); alert('Отправлено'); this.reset();">
+                <input type="text"
+                placeholder="Имя" required>
+                <input type="email"
+                placeholder="Email" required>
+                <textarea placeholder="Сообщение..." required></textarea>
+                <button>Отправить</button>
+            </form>
         </div>
      </section>
 </body>
